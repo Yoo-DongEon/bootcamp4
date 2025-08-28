@@ -1,0 +1,229 @@
+/* 기본 스타일 */
+body {
+    font-family: 'Malgun Gothic', sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* 전체 앱 컨테이너 */
+.app-container {
+    width: 500px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* 날짜 네비게이터 */
+.date-navigator {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.date-navigator button {
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    cursor: pointer;
+    color: #555;
+    transition: color 0.2s;
+}
+
+.date-navigator button:hover {
+    color: #007bff;
+}
+
+#current-date {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+#current-date:hover {
+    color: #007bff;
+}
+
+/* 입력 영역 */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#todo-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.2s;
+}
+
+#todo-input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+#add-todo-btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#add-todo-btn:hover {
+    background-color: #0056b3;
+}
+
+#add-todo-btn:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+/* 할 일 목록 */
+#todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: background-color 0.2s;
+}
+
+.todo-item.completed {
+    background-color: #e0f7de;
+}
+
+.todo-item.completed span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.todo-item span {
+    flex-grow: 1;
+    color: #333;
+}
+
+.todo-item button {
+    background: none;
+    border: none;
+    font-size: 1.4em;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: color 0.2s;
+}
+
+.complete-btn { color: #28a745; }
+.delete-btn { color: #dc3545; }
+
+.complete-btn:hover { color: #218838; }
+.delete-btn:hover { color: #c82333; }
+
+
+/* --- 날짜 선택 모달 스타일 --- */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-overlay.hidden {
+    display: none;
+}
+
+.date-picker-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+.go-to-today-btn {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #e7f3ff;
+    border: 1px solid #b3d7ff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #0056b3;
+    transition: background-color 0.2s;
+}
+
+.go-to-today-btn:hover {
+    background-color: #d0e7ff;
+}
+
+.date-list-container {
+    max-height: 400px;
+    overflow-y: scroll;
+    border: 1px solid #ddd;
+    margin: 15px 0;
+    padding: 5px;
+}
+
+.date-item {
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.date-item:hover {
+    background-color: #f0f0f0;
+}
+
+/* (추가) 오늘 날짜 강조 스타일 */
+.date-item.today-highlight {
+    background-color: #d0e7ff;
+    font-weight: bold;
+    border: 1px dashed #007bff;
+}
+
+#close-modal-btn {
+    padding: 10px 20px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#close-modal-btn:hover {
+    background-color: #5a6268;
+}

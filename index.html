@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do-List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>To-Do-List</h1>
+        
+        <div class="date-navigator">
+            <button id="prev-day-btn">⬅️</button>
+            <h2 id="current-date"></h2>
+            <button id="next-day-btn">➡️</button>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="todo-input" placeholder="새로운 일정을 입력하세요...">
+            <button id="add-todo-btn">추가</button>
+        </div>
+
+        <ul id="todo-list"></ul>
+    </div>
+
+    <div id="date-picker-modal" class="modal-overlay hidden">
+        <div class="date-picker-content">
+            <h3>날짜 선택</h3>
+            <div id="go-to-today-btn" class="go-to-today-btn"></div>
+            <div id="date-list-container" class="date-list-container"></div>
+            <button id="close-modal-btn">닫기</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
